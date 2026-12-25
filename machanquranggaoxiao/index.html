@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>码产区_高校码农聚集地_数字产业就业新坐标</title>
+<meta name="description" content="码产区聚焦高校码农聚集地与数字产业布局，解读码产区人才生态、园区动态、岗位机会与本地生活配套，助力开发者职业成长。">
+<meta name="keywords" content="码产区,高校码农聚集地,数字产业园区,开发者社区">
+<link rel="canonical" href="https://www.maprodu.com/">
+<meta property="og:title" content="码产区_高校码农聚集地_数字产业就业新坐标">
+<meta property="og:description" content="码产区聚焦高校码农聚集地与数字产业布局，解读码产区人才生态与岗位机会。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"码产区",
+  "alternateName":"高校码农聚集地",
+  "url":"https://www.maprodu.com/",
+  "description":"码产区聚焦高校码农聚集地与数字产业园区，提供人才生态、园区动态、岗位机会与本地生活方式内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"码产区","url":"https://www.maprodu.com/"}
+}
+</script>
+<style>
+:root{
+  --c-primary:#1f5fdd;
+  --c-primary-dark:#16409a;
+  --c-accent:#12a594;
+  --c-ink:#1a2233;
+  --c-ink-2:#4a566e;
+  --c-line:#dfe5f0;
+  --c-bg:#f4f7fc;
+  --c-card:#ffffff;
+  --shadow:0 6px 22px rgba(26,34,51,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;outline:2px solid transparent;}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1120px,92vw);margin-inline:auto;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.05em;color:var(--c-primary-dark);display:flex;align-items:center;gap:.5rem;}
+.logo::before{content:"";width:12px;height:24px;border-radius:4px;background:linear-gradient(180deg,var(--c-primary),var(--c-accent));}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--c-line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.2rem;color:var(--c-ink);cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap;}
+.nav a{padding:.45rem .8rem;border-radius:10px;color:var(--c-ink-2);font-size:.95rem;font-weight:500;transition:background .2s,color .2s;}
+.nav a:hover,.nav a:focus,.nav a.active{background:#e8efff;color:var(--c-primary-dark);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#12306e 0%,#1f5fdd 55%,#12a594 100%);
+  color:#fff;padding:4.5rem 0 5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.7;pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:0 0 1rem;font-weight:800;}
+.hero p.lead{font-size:1.05rem;max-width:46ch;color:#e6ecfb;margin:0 0 1.6rem;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--c-primary-dark);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22);text-decoration:none;}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.6rem;font-weight:800;color:#fff;}
+.hero-stats div span{font-size:.85rem;color:#cddaf5;}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card figure{margin:0;}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.82rem;color:#dbe6ff;margin-top:.6rem;}
+
+/* 通用 section */
+section{padding:4rem 0;}
+section.alt{background:#fff;}
+.sec-head{max-width:60ch;margin-bottom:2.2rem;}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .7rem;font-weight:800;letter-spacing:.01em;}
+.sec-head p{color:var(--c-ink-2);margin:0;font-size:.98rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--c-accent);background:#e4f7f4;padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d3f5;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--c-primary-dark);
+  background:#e8efff;border-radius:6px;padding:.15rem .55rem;align-self:flex-start;
+}
+.card h3{margin:0;font-size:1.06rem;line-height:1.45;font-weight:700;}
+.card p{margin:0;color:var(--c-ink-2);font-size:.9rem;}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#6b7791;padding-top:.5rem;}
+.like-btn{
+  border:1px solid var(--c-line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+  font-size:.8rem;color:var(--c-ink-2);cursor:pointer;transition:all .2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.like-btn:hover{border-color:var(--c-primary);color:var(--c-primary);}
+.like-btn.liked{background:#ffe9ef;border-color:#ff9db4;color:#c8214a;}
+.fav-btn{
+  border:1px solid var(--c-line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+  font-size:.8rem;color:var(--c-ink-2);cursor:pointer;transition:all .2s;
+}
+.fav-btn:hover{border-color:var(--c-accent);color:var(--c-accent);}
+.fav-btn.saved{background:#e4f7f4;border-color:var(--c-accent);color:#0b7a6d;font-weight:700;}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;}
+.chip{
+  border:1px solid var(--c-line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;color:var(--c-ink-2);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary);}
+.chip.active{background:var(--c-primary);border-color:var(--c-primary);color:#fff;font-weight:700;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--c-line);
+  border-radius:999px;padding:.35rem .9rem;
+}
+.search-box input{border:none;outline:none;font-size:.9rem;width:12rem;font-family:inherit;color:var(--c-ink);}
+.empty-tip{display:none;color:var(--c-ink-2);font-size:.92rem;padding:1rem 0;}
+.empty-tip.show{display:block;}
+
+/* 动态时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--c-line);}
+.timeline li{position:relative;padding:0 0 1.6rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:18px;height:18px;border-radius:50%;
+  background:#fff;border:3px solid var(--c-primary);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:700;color:var(--c-accent);letter-spacing:.04em;}
+.timeline h3{margin:.2rem 0 .3rem;font-size:1.05rem;}
+.timeline p{margin:0;color:var(--c-ink-2);font-size:.93rem;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--c-line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--c-ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f4f7fc;}
+.faq-q .ico{font-size:1.2rem;color:var(--c-primary);transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+.faq-a p{margin:.3rem 0 0;color:var(--c-ink-2);font-size:.93rem;}
+
+/* 统计条 */
+.stats-band{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;}
+.stats-band div{background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.4rem 1rem;}
+.stats-band strong{display:block;font-size:1.8rem;color:var(--c-primary-dark);font-weight:800;}
+.stats-band span{font-size:.86rem;color:var(--c-ink-2);}
+
+/* toast & 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--c-ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--c-primary);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,95,221,.4);opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--c-primary-dark);transform:translateY(-3px);}
+
+/* 页脚 */
+.site-footer{background:#132040;color:#c6d2ea;padding:3rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a7b7d4;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c6d2ea;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;font-size:.82rem;color:#8ea1c4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:2rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats-band{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--c-line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .6rem;border-bottom:1px solid #f0f3fa;}
+  section{padding:2.8rem 0;}
+  .hero{padding:3rem 0 3.4rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .stats-band{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">码产区</div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#overview">园区速览</a>
+      <a href="#talents">人才生态</a>
+      <a href="#news">码产区动态</a>
+      <a href="#life">园区生活</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="overview">
+  <div class="wrap">
+    <div>
+      <h1>码产区：让高校码农与数字产业园在这里相遇</h1>
+      <p class="lead">码产区是一座以开发者为核心的数字产业聚集区，汇聚高校码农、技术团队与创新型企业。从实习通道、开源共创到通勤与居住配套，我们把“写代码”这件事放进了真实可感的生活半径。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#news">查看码产区动态</a>
+        <a class="btn btn-ghost" href="#talents">了解人才生态</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>120+</strong><span>入驻技术团队</span></div>
+        <div><strong>8600</strong><span>常驻开发者</span></div>
+        <div><strong>37</strong><span>合作高校院系</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=70" alt="码产区园区内开发者在开放办公区协作编写代码的场景" loading="lazy" width="900" height="563">
+        <figcaption>码产区一号开放实验室，工作日下午的同步编程时段。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="talents">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">人才生态</span>
+      <h2>高校码农聚集地，怎样长成一片产业森林</h2>
+      <p>码产区的底层逻辑很朴素：把“高校—企业—园区”的边界模糊掉。学生在这里做真实项目，团队在这里拿到稳定的人才供给，园区则用通勤、住宿与协作空间承接两者。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="高校码农在码产区实训教室里进行小组项目讨论" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">实训通道</span>
+          <h3>从课堂作业到生产级代码</h3>
+          <p>码产区与37个高校院系共建实训基地，学生以真实需求单为作业，导师按周评审，毕业前就能积累可核查的项目记录。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=700&q=70" alt="码产区开源社区开发者进行代码走查与版本讨论" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">开源共创</span>
+          <h3>周五下午的开源共建日</h3>
+          <p>园区开源社区每月发布三到五个内部项目需求，开发者可自由认领模块，合并记录会同步到个人成长档案，成为求职时的硬凭证。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" alt="码产区企业技术负责人与高校学生进行一对一职业访谈" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">职业访谈</span>
+          <h3>把面试拆成可持续的对话</h3>
+          <p>码产区推动“顾问式访谈”机制，企业技术负责人一对一沟通，反馈以书面形式沉淀，帮助学生判断岗位而非盲目投递。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="stats-band">
+      <div><strong>4.2天</strong><span>平均岗位响应时长</span></div>
+      <div><strong>78%</strong><span>实习生转正比例</span></div>
+      <div><strong>1.5km</strong><span>通勤与生活半径</span></div>
+      <div><strong>92分</strong><span>开发者满意度评分</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">码产区动态</span>
+      <h2>园区新闻与开发者故事</h2>
+      <p>筛选下方标签或输入关键词，快速找到你关心的码产区资讯、技术分享与团队招募信息。</p>
+    </div>
+    <div class="filter-bar">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="news">园区新闻</button>
+      <button class="chip" data-filter="tech">技术分享</button>
+      <button class="chip" data-filter="job">团队招募</button>
+      <label class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="newsSearch" placeholder="搜索码产区资讯" aria-label="搜索码产区资讯">
+      </label>
+    </div>
+    <div class="grid grid-3" id="newsGrid">
+      <article class="card" data-cat="news">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=70" alt="码产区二期研发楼外立面与园区绿化步道" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">园区新闻</span>
+          <h3>码产区二期研发楼启用，新增工位1800个</h3>
+          <p>二期以低层院落式布局为主，配套共享会议室、静音舱与夜间自习区，重点承接人工智能与数据工程方向的成长型团队。</p>
+          <div class="card-meta">
+            <button class="like-btn" data-like><span>♥</span><span class="count">128</span></button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="tech">
+        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=700&q=70" alt="码产区技术分享会上演讲者讲解系统架构图" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">技术分享</span>
+          <h3>十二月码产区技术沙龙：从单体到微服务的渐进路径</h3>
+          <p>四位来自园区团队的工程师分享了迁移过程中的灰度方案、链路追踪实践与成本控制经验，现场拆解了三次真实回滚事件。</p>
+          <div class="card-meta">
+            <button class="like-btn" data-like><span>♥</span><span class="count">96</span></button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="job">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="码产区团队在开放式协作区进行招聘交流" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">团队招募</span>
+          <h3>码产区秋季联合招聘会：86个研发岗位同步开放</h3>
+          <p>覆盖后端、客户端、数据平台与测试开发方向，多数岗位提供实习转正路径，应聘者可现场体验项目沙盒环境。</p>
+          <div class="card-meta">
+            <button class="like-btn" data-like><span>♥</span><span class="count">174</span></button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="news">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=700&q=70" alt="码产区与高校签署人才培养合作协议的现场" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">园区新闻</span>
+          <h3>码产区新增三所合作高校，联合实验室挂牌</h3>
+          <p>新实验室将以边缘计算与智能终端方向为核心课题，面向大三、大四学生开放长期的科研助理岗位。</p>
+          <div class="card-meta">
+            <button class="like-btn" data-like><span>♥</span><span class="count">87</span></button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="tech">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="码产区开发者围坐讨论代码评审与性能优化" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">技术分享</span>
+          <h3>性能优化工作坊：把首屏加载压到1.2秒的六次改动</h3>
+          <p>工作坊以真实页面为样本，逐步演示资源拆分、渲染阻塞排查与图片策略调整，每一步都附有可复用的检查清单。</p>
+          <div class="card-meta">
+            <button class="like-btn" data-like><span>♥</span><span class="count">143</span></button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="job">
+        <img src="https://images.unsplash.com/photo-1541746972996-4e0b0f43e02a?auto=format&fit=crop&w=700&q=70" alt="码产区远程工位与线上协作场景" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">团队招募</span>
+          <h3>码产区开放远程协作席位，支持异地开发者常驻</h3>
+          <p>园区为异地成员提供共享工位与住宿名额，团队可按季度申请驻场周期，兼顾协作密度与个人节奏。</p>
+          <div class="card-meta">
+            <button class="like-btn" data-like><span>♥</span><span class="count">75</span></button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的码产区资讯，换个关键词试试吧。</p>
+  </div>
+</section>
+
+<section id="life">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">园区生活</span>
+      <h2>代码之外的码产区日常</h2>
+      <p>我们相信可持续的产出来自可持续的生活。码产区的配套围绕“步行可达”展开，让加班、通勤与生活的边界变得清晰。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=70" alt="码产区夜间食堂与休闲区域的灯光场景" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="tag">园区配套</span>
+          <h3>夜间食堂与静音自习区</h3>
+          <p>研发楼一层设有延时食堂，晚十点后供应简餐；相邻的静音自习区提供独立电源与稳定网络，支持深度编码而不被打断。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=70" alt="码产区开发者社区聚会交流的场景" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="tag">社区活动</span>
+          <h3>周三夜跑与周末代码马拉松</h3>
+          <p>社区自发组织的夜跑沿园区环线展开，周末则举办48小时代码马拉松，成果直接在园区展示墙发布，由同行投票点评。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">近期时间线</span>
+      <h2>码产区的时间刻度</h2>
+      <p>记录码产区正在发生的变化，也记录每一个具体的人。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2026-12-18">2026年12月18日</time>
+        <h3>码产区年度开发者大会开放报名</h3>
+        <p>本届以“从校园到生产”为主题，设置实训成果展、开源项目路演与技术招聘直通区三个板块。</p>
+      </li>
+      <li>
+        <time datetime="2026-12-05">2026年12月5日</time>
+        <h3>园区共享实验室完成设备升级</h3>
+        <p>新增多组开发测试机柜与网络仿真环境，供入驻团队与高校联合课题组预约使用。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-21">2026年11月21日</time>
+        <h3>码产区实习生开放日举行</h3>
+        <p>超过四百名高校码农参与现场项目体验，其中六成获得后续实习面试机会。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于码产区，你可能想知道的</h2>
+      <p>点击问题展开答案，内容会根据园区最新安排持续更新。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">码产区适合什么样的开发者？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>码产区面向在校高年级学生、应届毕业生以及工作三年内的开发者。园区内既有承接实训的高校院系，也有需要快速补充研发力量的成长型团队，两类人群在项目协作中形成稳定互补。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">入驻码产区需要哪些条件？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>团队需具备明确的技术方向与真实研发需求，提交团队介绍与用人计划后，园区会在五个工作日内反馈评估结果。个人开发者可通过实训通道或开源共建日参与码产区的日常活动。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">码产区的通勤与住宿如何安排？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>园区紧邻地铁与公交枢纽，合作高校通勤时间多在二十分钟以内。园区配套人才公寓与短租宿舍，面向实习与驻场开发者在申请通过后优先安排。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参加码产区的技术沙龙与开源共建？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>所有活动均在园区公告栏与社区平台提前发布，按页面指引报名即可。开源共建日无需提前面试，当天到场后即可认领模块并加入小组协作。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">码产区的信息更新频率是怎样的？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>园区新闻、技术分享与团队招募信息每周更新，重大调整会以专题形式发布。本页动态列表同步更新，可按标签筛选或搜索关键词快速定位。</p></div>
+      </div>
+    </div>
+    <div class="hero-actions" style="margin-top:2rem;">
+      <button class="btn btn-primary" id="shareBtn" style="background:var(--c-primary);color:#fff;">分享本页</button>
+      <button class="btn btn-ghost" id="copyBtn" style="border-color:var(--c-line);color:var(--c-ink-2);">复制页面链接</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>码产区</h3>
+      <p>码产区是以开发者为核心的数字产业聚集区，服务高校码农、技术团队与创新企业，提供实训通道、开源共创、岗位对接与园区生活配套。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#overview">园区速览</a></li>
+        <li><a href="#talents">人才生态</a></li>
+        <li><a href="#news">码产区动态</a></li>
+        <li><a href="#life">园区生活</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系码产区</h3>
+      <ul>
+        <li>咨询邮箱：hello@maprodu.com</li>
+        <li>合作热线：010-5588 2026</li>
+        <li>园区地址：数字产业大道 18 号</li>
+        <li>开放时间：周一至周六 9:00–22:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">
+    <span>© 2026 码产区 版权所有</span>
+    <span>高校码农聚集地 · 数字产业就业新坐标</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#newsGrid .card');
+  var search = document.getElementById('newsSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        showToast('已点赞，感谢支持码产区内容');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '收藏';
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '已收藏';
+        showToast('已加入收藏，稍后可在个人列表查看');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = q.nextElementSibling;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 / 分享 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：可将本页链接发给同学或同事，一起了解码产区');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 当前导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = nav.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120, current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+})();
+</script>
+</body>
+</html>
